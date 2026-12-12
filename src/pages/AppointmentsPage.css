@@ -1,0 +1,24 @@
+@media (max-width: 600px) {
+  .appointment-steps {
+    justify-content: space-between !important;
+    margin-bottom: 24px !important;
+  }
+
+  .appointment-step {
+    flex: 0 1 auto;
+  }
+
+  .appointment-step__label {
+    width: 72px;
+    min-height: 26px;
+    white-space: normal !important;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  .appointment-step__connector {
+    flex: 0 1 18px;
+    width: 18px !important;
+    margin: 0 4px 22px !important;
+  }
+}

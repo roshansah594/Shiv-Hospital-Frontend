@@ -1,0 +1,125 @@
+.admin-portal-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.admin-portal-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 13px;
+}
+
+.admin-portal-date,
+.admin-portal-notifications,
+.admin-portal-identity {
+  display: flex;
+  align-items: center;
+}
+
+.admin-portal-date {
+  gap: 6px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.admin-portal-identity {
+  gap: 8px;
+  min-width: 0;
+}
+
+.admin-portal-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.admin-portal-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.admin-portal-content {
+  min-width: 0;
+  scroll-margin-top: 84px;
+}
+
+@media (max-width: 1024px) {
+  .admin-portal-layout {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 800px) {
+  .admin-portal-main {
+    padding: 16px;
+  }
+
+  .admin-portal-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .admin-portal-content {
+    scroll-margin-top: 120px;
+  }
+}
+
+@media (max-width: 560px) {
+  .admin-portal-header {
+    padding: 10px 0 !important;
+  }
+
+  .admin-portal-header__inner {
+    flex-wrap: wrap;
+    padding: 0 14px;
+    gap: 8px;
+  }
+
+  .admin-portal-header__inner > :first-child {
+    flex: 1 1 100%;
+  }
+
+  .admin-portal-header__actions {
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12px;
+  }
+
+  .admin-portal-date {
+    display: none;
+  }
+
+  .admin-portal-main {
+    padding: 12px;
+  }
+
+  .admin-portal-content {
+    scroll-margin-top: 110px;
+  }
+}
+
+.pharmacy-pos-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(360px, 1.45fr);
+  gap: 18px;
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .pharmacy-pos-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
